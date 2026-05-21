@@ -1,0 +1,32 @@
+{
+  "name": "finedge",
+  "version": "1.0.0",
+  "description": "Personal Finance & Expense Tracker",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "build": "node server.js",
+    "test": "jest --testPathPatterns=tests/ --forceExit"
+  },
+  "author": "Sudheer Velishala",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.4.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^7.1.1",
+    "mongoose": "^9.4.1"
+  },
+  "devDependencies": {
+    "jest": "^30.3.0",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.2.2"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testTimeout": 10000
+  }
+}
